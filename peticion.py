@@ -3,7 +3,7 @@ def entrada():
 	num2 = float(input("Dame el segundo numero a sumar "))
 	suma = num1 + num2
 	producto = num1 * num2
-	print("El resultado es de la suma : " ,num1 + num2, "resultado del producto: ",producto )
-
+	division = num1/num2
+	print("El resultado es de la suma : " ,suma, "resultado del producto: ",producto," Resultado de la division ", division )
 entrada()
 
